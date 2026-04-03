@@ -1,0 +1,190 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <title>Suguru Geto | Fanpage</title>
+  <style>
+    * {
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+    }
+
+    body {
+      font-family: 'Segoe UI', sans-serif;
+      background: #0b0b0b;
+      color: #eaeaea;
+      scroll-behavior: smooth;
+    }
+
+    nav {
+      position: fixed;
+      top: 0;
+      width: 100%;
+      background: rgba(0,0,0,0.9);
+      padding: 15px;
+      display: flex;
+      justify-content: center;
+      gap: 25px;
+      z-index: 1000;
+    }
+
+    nav a {
+      color: white;
+      text-decoration: none;
+      font-size: 14px;
+      transition: 0.3s;
+    }
+
+    nav a:hover {
+      color: #a855f7;
+    }
+
+    header {
+      height: 100vh;
+      display: flex;
+      flex-direction: column;
+      justify-content: center;
+      align-items: center;
+      text-align: center;
+      background: linear-gradient(to bottom, rgba(0,0,0,0.7), #0b0b0b), url('Geto.jpg');
+      background-size: cover;
+      background-position: center;
+    }
+
+    header h1 {
+      font-size: 4em;
+      letter-spacing: 2px;
+    }
+
+    header p {
+      margin-top: 10px;
+      font-style: italic;
+      color: #ccc;
+    }
+
+    section {
+      padding: 80px 20px;
+      max-width: 1000px;
+      margin: auto;
+    }
+
+    h2 {
+      margin-bottom: 20px;
+      border-bottom: 1px solid #333;
+      padding-bottom: 10px;
+    }
+
+    .gallery {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+      gap: 15px;
+    }
+
+    .gallery img {
+      width: 100%;
+      border-radius: 12px;
+      transition: 0.4s;
+    }
+
+    .gallery img:hover {
+      transform: scale(1.05);
+    }
+
+    .quote {
+      font-style: italic;
+      margin: 15px 0;
+      color: #bbb;
+    }
+
+    footer {
+      text-align: center;
+      padding: 30px;
+      background: black;
+      color: #666;
+    }
+
+  </style>
+</head>
+<body>
+
+<nav>
+  <a href="#inicio">Inicio</a>
+  <a href="#biografia">Biografía</a>
+  <a href="#psicologia">Psicología</a>
+  <a href="#frases">Frases</a>
+  <a href="#galeria">Galería</a>
+  <a href="#opinion">Mi visión</a>
+</nav>
+
+<header id="inicio">
+  <h1>Suguru Geto</h1>
+  <p>Los débiles no merecen vivir en este mundo</p>
+</header>
+
+<section id="biografia">
+  <img src="Suguru.jpg" alt="Geto" style="width:100%; border-radius:12px; margin-bottom:20px;">
+  <h2>Biografía</h2>
+  <p>
+    Suguru Geto fue uno de los hechiceros más prometedores de su generación. Durante su juventud,
+    creía firmemente en proteger a los humanos, incluso si eso significaba sacrificarse a sí mismo.
+  </p>
+  <p>
+    Sin embargo, tras enfrentar repetidamente la crueldad y la hipocresía humana, su percepción cambió.
+    Llegó a la conclusión de que los humanos no hechiceros eran la raíz del sufrimiento.
+  </p>
+</section>
+
+<section id="psicologia">
+  <h2>Análisis psicológico</h2>
+  <p>
+    Geto no se convierte en antagonista por maldad, sino por agotamiento emocional.
+    Su empatía extrema se transforma en desprecio al no poder sostener el dolor constante.
+  </p>
+  <p>
+    Su caída representa un quiebre ideológico: cuando el idealismo se enfrenta a una realidad insoportable,
+    puede mutar en algo completamente opuesto.
+  </p>
+  <p class="quote">
+    Si proteger a los débiles implica cargar con todo este sufrimiento, entonces ese sistema está roto.
+  </p>
+</section>
+
+<section id="frases">
+  <h2>Frases icónicas</h2>
+  <ul>
+    <li>Los débiles no merecen vivir</li>
+    <li>Los humanos son monos</li>
+    <li>Solo los hechiceros deberían existir</li>
+    <li>No puedo seguir fingiendo que esto tiene sentido</li>
+  </ul>
+</section>
+
+<section id="galeria">
+  <h2>Galería</h2>
+  <div class="gallery">
+    <img src="TE AMO GETO.png" alt="Suguru Geto 1">
+    <img src="Geto.jpg" alt="Suguru Geto 2">
+    <img src="Suguru.jpg" alt="Suguru Geto 3">
+  </div>
+</section>
+
+<section id="opinion">
+  <img src="TE AMO GETO.png" alt="Geto" style="width:100%; border-radius:12px; margin-bottom:20px;">
+  <h2>Mi visión</h2>
+  <p>
+    No lo veo como un villano. Lo veo como alguien que vio demasiado, que entendió demasiado,
+    y que simplemente no pudo volver atrás.
+  </p>
+  <p>
+    Su historia no es sobre maldad, sino sobre ruptura.
+    Sobre lo que pasa cuando alguien que quería salvar a todos deja de creer que valga la pena.
+  </p>
+</section>
+
+<footer>
+  <p>Fanpage dedicada a Suguru Geto</p>
+</footer>
+
+</body>
+</html>
